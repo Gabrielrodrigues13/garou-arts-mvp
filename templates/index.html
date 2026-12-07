@@ -1,10 +1,13 @@
 <!doctype html>
 <html lang="pt-BR">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Garou Arts — MVP</title>
-<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
-</head>
-<body><main><h1>Sistema de Gestão da Garou Arts</h1><p>Ambiente inicial de desenvolvimento. Funcionalidades em construção.</p></main></body>
-</html>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Garou Arts — Gestão</title><link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}"></head>
+<body>
+<a class="skip" href="#conteudo">Ir para conteúdo</a>
+<aside><h2>GAROU ARTS</h2><p>Sistema de Gestão</p><nav aria-label="Menu principal"><a href="/">Início</a><a href="#clientes">Clientes</a><a href="#pedidos">Pedidos</a></nav></aside>
+<main id="conteudo" tabindex="-1"><header><h1>Sistema de Gestão da Garou Arts</h1><button type="button" id="contraste" aria-pressed="false">Alto contraste</button></header>
+<h2>Bem-vindo ao painel</h2><p>Organize seus clientes e pedidos em um só lugar.</p>
+<section class="cards" aria-label="Navegação rápida"><article><h2>Clientes</h2><p>Gerenciamento de contatos</p><a class="action" href="#clientes">Acessar clientes</a></article><article><h2>Pedidos</h2><p>Acompanhamento de serviços</p><a class="action" href="#pedidos">Acessar pedidos</a></article></section>
+<section id="clientes"><h2>Clientes</h2><p>Cadastro e consulta em desenvolvimento.</p></section>
+<section id="pedidos"><h2>Pedidos</h2><p>Cadastro e acompanhamento em desenvolvimento.</p></section>
+</main><script src="{{ url_for('static', filename='js/accessibility.js') }}"></script></body></html>
